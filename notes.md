@@ -26,3 +26,8 @@ docker compose exec marzban xray x25519
 ```bash
 docker compose exec marzban openssl rand -hex 8
 ```
+
+## Generate passwords
+```bash
+openssl rand -base64 16
+```
